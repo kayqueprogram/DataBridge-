@@ -1,10 +1,10 @@
-# FKS DataSync
+# Firebase to MySQL Sync
 
 Pipeline ETL automatizado para sincronização de dados entre Firebase Firestore e MySQL.
 
 ## 📋 Descrição
 
-FKS DataSync é uma solução robusta de integração que sincroniza dados do Firebase Firestore para um banco de dados MySQL, permitindo análises SQL complexas, relatórios e backup de dados não-relacionais em formato relacional.
+Solução robusta de integração que sincroniza dados do Firebase Firestore para um banco de dados MySQL, permitindo análises SQL complexas, relatórios e backup de dados não-relacionais em formato relacional.
 
 ## ✨ Funcionalidades
 
@@ -80,7 +80,7 @@ python main.py
 **Windows (Task Scheduler):**
 ```powershell
 # Criar tarefa para executar diariamente às 02:00
-schtasks /create /tn "FKS DataSync" /tr "python C:\caminho\para\main.py" /sc daily /st 02:00
+schtasks /create /tn "Firebase MySQL Sync" /tr "python C:\caminho\para\main.py" /sc daily /st 02:00
 ```
 
 **Linux/Mac (Cron):**
@@ -236,11 +236,11 @@ __pycache__/
 
 ## 📝 Licença
 
-Este projeto é proprietário da FKS.
+Este projeto é de uso pessoal.
 
 ## 👤 Autor
 
-**Kayque - FKS Project**
+**Kayque**
 
 ## 🆘 Suporte
 
